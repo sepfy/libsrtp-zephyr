@@ -1,0 +1,6 @@
+#ifndef LIBSRTP_ZEPHYR_SHIM_SRTP2_SRTP_H_
+#define LIBSRTP_ZEPHYR_SHIM_SRTP2_SRTP_H_
+
+#include <srtp.h>
+
+#endif /* LIBSRTP_ZEPHYR_SHIM_SRTP2_SRTP_H_ */

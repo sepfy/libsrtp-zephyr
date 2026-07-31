@@ -1,0 +1,4 @@
+name: libsrtp
+build:
+  cmake: zephyr
+  kconfig: zephyr/Kconfig

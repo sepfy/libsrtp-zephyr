@@ -1,0 +1,9 @@
+menu "libsrtp external module"
+
+config LIBSRTP_EXT
+	bool "Enable external libsrtp module"
+	default n
+	help
+	  Enable external libsrtp module integration.
+
+endmenu
