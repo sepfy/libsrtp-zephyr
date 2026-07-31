@@ -1,3 +1,6 @@
-[submodule "upstream"]
-	path = upstream
+[submodule "libsrtp"]
+	path = libsrtp
 	url = https://github.com/cisco/libsrtp.git
+[submodule "cjson"]
+	path = cjson
+	url = https://github.com/DaveGamble/cJSON.git

@@ -1,4 +1,10 @@
-menu "libsrtp external module"
+menu "libpeer Zephyr dependencies"
+
+config CJSON
+	bool "cJSON support"
+	default n
+	help
+	  Enable the cJSON parser and generator library.
 
 config LIBSRTP
 	bool "libSRTP support"
