@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20.0)
 
-if(CONFIG_LIBSRTP_EXT)
+if(CONFIG_LIBSRTP)
 
 zephyr_library_named(libsrtp_ext)
 

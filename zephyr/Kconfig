@@ -1,9 +1,9 @@
 menu "libsrtp external module"
 
-config LIBSRTP_EXT
-	bool "Enable external libsrtp module"
+config LIBSRTP
+	bool "libSRTP support"
 	default n
 	help
-	  Enable external libsrtp module integration.
+	  Enable the libSRTP secure RTP library.
 
 endmenu

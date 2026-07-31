@@ -20,7 +20,7 @@ Add this project to your application's `west.yml`:
 Then enable the module in the application configuration:
 
 ```conf
-CONFIG_LIBSRTP_EXT=y
+CONFIG_LIBSRTP=y
 ```
 
 Run `west update` before building so that the pinned upstream submodule is
