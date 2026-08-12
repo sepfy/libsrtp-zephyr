@@ -1,4 +1,4 @@
-zephyr_library_named(libsrtp_ext)
+zephyr_library_named(srtp)
 
 set(LIBSRTP_SRC_ROOT ${CMAKE_CURRENT_LIST_DIR}/../../libsrtp)
 
@@ -23,12 +23,12 @@ zephyr_library_sources(
   ${LIBSRTP_SRC_ROOT}/crypto/replay/rdbx.c
 )
 
-target_compile_definitions(libsrtp_ext PRIVATE
+target_compile_definitions(srtp PRIVATE
   HAVE_CONFIG_H
   ssize_t=_ssize_t
 )
 
-target_compile_options(libsrtp_ext PRIVATE
+target_compile_options(srtp PRIVATE
   -include
   ${CMAKE_CURRENT_LIST_DIR}/compat.h
 )

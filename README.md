@@ -37,7 +37,7 @@ initialized and checked out.
 
 `CONFIG_CJSON` builds the `cjson` Zephyr library and exposes `cJSON.h`.
 
-`CONFIG_LIBSRTP` builds the `libsrtp_ext` Zephyr library and exposes both
+`CONFIG_LIBSRTP` builds the `srtp` Zephyr library (`libsrtp.a`) and exposes both
 `srtp.h` and the conventional `srtp2/srtp.h` include path.
 
 ## Version and licensing
